@@ -4,10 +4,10 @@
 
 | 分类 | 模块与源文件 |
 | --- | --- |
-| 商业 | [商业问题](docs/business/markets/index.md) · [组织和人](docs/business/people/index.md) |
+| 商业 | [商业问题](docs/business/markets/index.md) · [产品](docs/business/product/index.md) · [组织和人](docs/business/people/index.md) |
 | 信息技术 | [计算机和互联网](docs/it/computing/index.md) · [大模型LLM](docs/it/llm/index.md) · [智能体Agent](docs/it/agent/index.md) |
 | 物理技术 | [制造业](docs/physical/manufacturing/index.md) · [房地产](docs/physical/real-estate/index.md) |
-| 科学 | [信息论](docs/science/information/index.md) · [概率论与统计学](docs/science/statistics/index.md) |
+| 科学 | [概率论与统计学](docs/science/statistics/index.md) · [信息论](docs/science/information/index.md) |
 
 ## 写文章
 

@@ -5,6 +5,7 @@ export const groups = [
     title: '商业',
     modules: [
       { title: '商业问题', link: '/business/markets/' },
+      { title: '产品', link: '/business/product/' },
       { title: '组织和人', link: '/business/people/' }
     ]
   },
@@ -29,8 +30,8 @@ export const groups = [
     id: 'science',
     title: '科学',
     modules: [
-      { title: '信息论', link: '/science/information/' },
-      { title: '概率论与统计学', link: '/science/statistics/' }
+      { title: '概率论与统计学', link: '/science/statistics/' },
+      { title: '信息论', link: '/science/information/' }
     ]
   }
 ]
