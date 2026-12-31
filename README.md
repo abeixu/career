@@ -17,7 +17,7 @@
 - [计算机的诞生](./birth.md)
 ```
 
-图片可以放在文章旁的 `images/` 文件夹里，用相对路径引用。要修改卡片简介、分类或顺序，编辑 [catalog.mjs](docs/.vitepress/catalog.mjs)。
+图片可以放在文章旁的 `images/` 文件夹里，用相对路径引用。要修改模块名称、分类或顺序，编辑 [catalog.mjs](docs/.vitepress/catalog.mjs)。
 
 ## 预览和发布
 

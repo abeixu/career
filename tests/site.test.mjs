@@ -15,6 +15,9 @@ test('Home contains one link per module in catalog order, with no hero', () => {
     groups.map(g => g.title))
   assert.deepEqual([...main.matchAll(/<a\b[^>]*href="([^"]+)"/g)].map(m => m[1]),
     entries.map(m => '/career' + m.link))
+  const cardText = [...main.matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/g)]
+    .map(m => m[1].replace(/<[^>]+>/g, '').trim())
+  assert.deepEqual(cardText, entries.map(m => m.title))
   assert.equal(new Set(entries.map(m => m.link)).size, entries.length)
 })
 
