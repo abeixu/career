@@ -11,11 +11,9 @@
 
 ## 写文章
 
-每个模块对应一个文件夹。直接编辑上表中的 `index.md` 即可修改模块页。新增独立文章时，把 Markdown 文件放在同一文件夹中，再从模块页链接过去。例如，在 `docs/it/computing/` 下新建 `birth.md`，用一级标题写文章名，然后在该目录的 `index.md` 加入以下一行。
+每个模块对应一个文件夹。直接编辑上表中的 `index.md` 即可修改模块页。
 
-```markdown
-- [计算机的诞生](./birth.md)
-```
+“计算机和互联网”的[简介](docs/it/computing/index.md)和[计算机的诞生](docs/it/computing/birth.md)是两个独立页面。新增文章时，在同一文件夹中新建 Markdown 文件，用一级标题写文章名，再到 [config.mjs](docs/.vitepress/config.mjs) 的 `sidebar` 中，按阅读顺序将链接加到 `[computing.link]` 列表。
 
 图片可以放在文章旁的 `images/` 文件夹里，用相对路径引用。要修改模块名称、分类或顺序，编辑 [catalog.mjs](docs/.vitepress/catalog.mjs)。
 

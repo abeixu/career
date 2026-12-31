@@ -33,10 +33,28 @@ for (const { title, link } of entries) {
   })
 }
 
-test('Local search includes all modules', async () => {
+test('Computing opens on the introduction and keeps its article in the same sidebar', () => {
+  const base = '/career/it/computing/'
+  const intro = read('it/computing/index.html')
+  const article = read('it/computing/birth.html')
+  for (const html of [intro, article]) {
+    const sidebar = html.match(/<nav\b[^>]*id="VPSidebarNav"[^>]*>([\s\S]*?)<\/nav>/)[1]
+    const top = html.match(/<a class="title" href="\/career\/"[^>]*>([\s\S]*?)<\/a>/)[1]
+    assert.equal(top.replace(/<[^>]+>/g, '').trim(), '计算机和互联网')
+    assert.match(sidebar, /<h2[^>]*>计算机和互联网<\/h2>/)
+    const links = [...sidebar.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)]
+    assert.deepEqual(links.map(m => [m[1], m[2].replace(/<[^>]+>/g, '').trim()]),
+      [[base, '简介'], [base + 'birth.html', '计算机的诞生']])
+  }
+  assert.match(intro, /<h1\b[^>]*>简介/)
+  assert.match(article, /<h1\b[^>]*>计算机的诞生/)
+})
+
+test('Local search includes all modules and the first computing article', async () => {
   const chunks = new URL('assets/chunks/', dist)
   const file = readdirSync(chunks).find(name => name.startsWith('@localSearchIndexroot.'))
   const { default: index } = await import(new URL(file, chunks))
   const links = Object.values(JSON.parse(index).documentIds).map(id => id.split('#')[0])
   for (const entry of entries) assert.ok(links.includes('/career' + entry.link), entry.title)
+  assert.ok(links.includes('/career/it/computing/birth.html'))
 })
