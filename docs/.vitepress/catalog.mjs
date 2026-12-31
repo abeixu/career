@@ -22,7 +22,7 @@ export const groups = [
     id: 'physical',
     title: '物理技术',
     modules: [
-      { title: '制造业', link: '/physical/manufacturing/' },
+      { title: '制造业', subtitle: '工业制造世界', link: '/physical/manufacturing/' },
       { title: '房地产', link: '/physical/real-estate/' }
     ]
   },

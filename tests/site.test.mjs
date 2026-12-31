@@ -16,9 +16,11 @@ test('Home shows only the module directory, without a navbar or hero', () => {
     groups.map(g => g.title))
   assert.deepEqual([...main.matchAll(/<a\b[^>]*href="([^"]+)"/g)].map(m => m[1]),
     entries.map(m => '/career' + m.link))
-  const cardText = [...main.matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/g)]
-    .map(m => m[1].replace(/<[^>]+>/g, '').trim())
-  assert.deepEqual(cardText, entries.map(m => m.title))
+  const cards = [...main.matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/g)]
+  assert.deepEqual(cards.map(m => m[1].match(/<h3\b[^>]*>([^<]+)<\/h3>/)?.[1]),
+    entries.map(m => m.title))
+  assert.deepEqual(cards.map(m => m[1].match(/<p\b[^>]*>([^<]*)<\/p>/)?.[1]),
+    entries.map(m => m.subtitle))
   assert.equal(new Set(entries.map(m => m.link)).size, entries.length)
 })
 

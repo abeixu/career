@@ -12,6 +12,7 @@ import { groups } from '../catalog.mjs'
         <li v-for="entry in group.modules" :key="entry.link">
           <a :href="withBase(entry.link)">
             <h3>{{ entry.title }}</h3>
+            <p v-if="entry.subtitle">{{ entry.subtitle }}</p>
           </a>
         </li>
       </ul>
@@ -44,7 +45,9 @@ ul {
 }
 a {
   display: flex;
-  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  gap: .5rem;
   height: 100%;
   min-height: calc(6.5rem + 2px);
   padding: 1.5rem;
@@ -60,6 +63,12 @@ h3 {
   font-size: 1rem;
   line-height: 1.5;
   font-weight: 600;
+}
+p {
+  margin: 0;
+  font-size: .875rem;
+  line-height: 1.5rem;
+  color: var(--vp-c-text-2);
 }
 @media (min-width: 40rem) {
   .directory { padding-inline: 3rem; }
