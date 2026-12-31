@@ -30,7 +30,7 @@ export const groups = [
     id: 'science',
     title: '科学',
     modules: [
-      { title: '概率论与统计学', link: '/science/statistics/' },
+      { title: '数理统计学', link: '/science/statistics/' },
       { title: '信息论', link: '/science/information/' }
     ]
   }
