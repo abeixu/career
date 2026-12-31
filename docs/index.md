@@ -1,5 +1,6 @@
 ---
 layout: home
+navbar: false
 markdownStyles: false
 search: false
 titleTemplate: false

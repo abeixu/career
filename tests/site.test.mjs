@@ -8,8 +8,9 @@ const read = path => readFileSync(new URL(path, dist), 'utf8')
 const home = read('index.html')
 const entries = groups.flatMap(group => group.modules)
 
-test('Home contains one link per module in catalog order, with no hero', () => {
+test('Home shows only the module directory, without a navbar or hero', () => {
   const main = home.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)[1]
+  assert.doesNotMatch(home, /<header\b/)
   assert.doesNotMatch(home, /class="[^"]*VPHomeHero/)
   assert.deepEqual([...main.matchAll(/<h2\b[^>]*>([^<]+)<\/h2>/g)].map(m => m[1]),
     groups.map(g => g.title))
