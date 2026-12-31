@@ -1,0 +1,11 @@
+:root {
+  --vp-font-family-base: 'HarmonyOS Sans', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif;
+}
+.VPHome.VPHome { margin-bottom: 3rem; }
+.VPNavBar.home:not(.top) {
+  background-color: color-mix(in srgb, var(--vp-c-bg) 85%, transparent);
+  backdrop-filter: blur(15px);
+}
+@media (prefers-reduced-motion: reduce) {
+  .directory a { transition: none; }
+}
