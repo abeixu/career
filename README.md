@@ -5,9 +5,9 @@
 | 分类 | 模块与源文件 |
 | --- | --- |
 | 商业 | [商业框架](docs/business/markets/index.md) · [行业问题](docs/business/industries/index.md) · [产品](docs/business/product/index.md) · [组织和人](docs/business/people/index.md) · [专业能力](docs/business/skills/index.md) |
-| 信息技术 | [计算机和互联网](docs/it/computing/index.md) · [大模型LLM](docs/it/llm/index.md) · [智能体Agent](docs/it/agent/index.md) |
-| 物理技术 | [制造业](docs/physical/manufacturing/index.md) · [建筑业](docs/physical/real-estate/index.md) |
-| 科学 | [数理统计学](docs/science/statistics/index.md) · [信息论](docs/science/information/index.md) |
+| 信息技术 | [智能体](docs/it/agent/index.md) · [大语言模型](docs/it/llm/index.md) · [计算机和互联网](docs/it/computing/index.md) |
+| 物理技术 | [建筑业](docs/physical/real-estate/index.md) · [制造业](docs/physical/manufacturing/index.md) |
+| 科学 | [信息论](docs/science/information/index.md) · [数理统计学](docs/science/statistics/index.md) |
 
 ## 写文章
 

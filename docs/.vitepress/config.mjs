@@ -54,7 +54,7 @@ export default defineConfig({
           }
         },
         // VitePress uses prefix matching. Index title suffixes so searches like
-        // 互联网, 统计学 or LLM also work without changing the rendered document.
+        // 互联网, 统计学 or 语言模型 also work without changing the rendered document.
         _render(src, env, md) {
           const html = md.render(src, env)
           if (env.frontmatter?.search === false) return ''

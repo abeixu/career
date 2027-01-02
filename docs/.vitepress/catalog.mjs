@@ -15,25 +15,25 @@ export const groups = [
     id: 'it',
     title: '信息技术',
     modules: [
-      { title: '计算机和互联网', link: '/it/computing/' },
-      { title: '大模型LLM', link: '/it/llm/' },
-      { title: '智能体Agent', link: '/it/agent/' }
+      { title: '智能体', link: '/it/agent/' },
+      { title: '大语言模型', link: '/it/llm/' },
+      { title: '计算机和互联网', link: '/it/computing/' }
     ]
   },
   {
     id: 'physical',
     title: '物理技术',
     modules: [
-      { title: '制造业', subtitle: '工业制造世界', link: '/physical/manufacturing/' },
-      { title: '建筑业', link: '/physical/real-estate/' }
+      { title: '建筑业', link: '/physical/real-estate/' },
+      { title: '制造业', link: '/physical/manufacturing/' }
     ]
   },
   {
     id: 'science',
     title: '科学',
     modules: [
-      { title: '数理统计学', link: '/science/statistics/' },
-      { title: '信息论', link: '/science/information/' }
+      { title: '信息论', link: '/science/information/' },
+      { title: '数理统计学', link: '/science/statistics/' }
     ]
   }
 ]
