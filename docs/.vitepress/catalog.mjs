@@ -4,9 +4,11 @@ export const groups = [
     id: 'business',
     title: '商业',
     modules: [
-      { title: '商业问题', link: '/business/markets/' },
+      { title: '商业框架', link: '/business/markets/' },
+      { title: '行业问题', link: '/business/industries/' },
       { title: '产品', link: '/business/product/' },
-      { title: '组织和人', link: '/business/people/' }
+      { title: '组织和人', link: '/business/people/' },
+      { title: '专业能力', link: '/business/skills/' }
     ]
   },
   {
@@ -23,7 +25,7 @@ export const groups = [
     title: '物理技术',
     modules: [
       { title: '制造业', subtitle: '工业制造世界', link: '/physical/manufacturing/' },
-      { title: '房地产', link: '/physical/real-estate/' }
+      { title: '建筑业', link: '/physical/real-estate/' }
     ]
   },
   {

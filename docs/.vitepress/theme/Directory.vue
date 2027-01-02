@@ -77,6 +77,7 @@ p {
 @media (min-width: 60rem) {
   .directory { padding-inline: 4rem; }
   ul { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  #business + ul { grid-template-columns: repeat(5, minmax(0, 1fr)); }
   a { min-height: calc(8rem + 2px); }
 }
 </style>
