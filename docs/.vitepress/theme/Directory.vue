@@ -38,7 +38,8 @@ h2 {
 }
 ul {
   display: grid;
-  gap: 1rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(.625rem, 1.4vw, 1rem);
   list-style: none;
   padding: 0;
   margin: 0;
@@ -49,8 +50,9 @@ a {
   justify-content: center;
   gap: .5rem;
   height: 100%;
-  min-height: calc(6.5rem + 2px);
-  padding: 1.5rem;
+  min-height: clamp(4rem, 8vw, 5.5rem);
+  padding: .375rem;
+  text-align: center;
   border: 1px solid var(--vp-c-bg-soft);
   background: var(--vp-c-bg-soft);
   border-radius: .75rem;
@@ -63,6 +65,8 @@ h3 {
   font-size: 1rem;
   line-height: 1.5;
   font-weight: 600;
+  letter-spacing: .04em;
+  text-wrap: balance;
 }
 p {
   margin: 0;
@@ -70,30 +74,15 @@ p {
   line-height: 1.5rem;
   color: var(--vp-c-text-2);
 }
-#business + ul {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(.625rem, 1.4vw, 1rem);
-}
-#business + ul a {
-  min-height: clamp(4rem, 8vw, 5.5rem);
-  padding: 1rem .5rem;
-  text-align: center;
-}
-#business + ul h3 {
-  letter-spacing: .04em;
-}
 @media (max-width: 22rem) {
-  #business + ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (min-width: 40rem) {
   .directory { padding-inline: 3rem; }
-  ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  #business + ul { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  ul { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
 @media (min-width: 60rem) {
   .directory { padding-inline: 4rem; }
-  ul { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  #business + ul h3 { font-size: 1.0625rem; }
-  a { min-height: calc(8rem + 2px); }
+  h3 { font-size: 1.0625rem; }
 }
 </style>
